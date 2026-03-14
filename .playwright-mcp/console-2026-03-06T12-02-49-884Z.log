@@ -1,0 +1,2 @@
+[    2990ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://adactinhotelapp.com/favicon.ico:0
+[   27756ms] [ERROR] Mixed Content: The page at 'https://adactinhotelapp.com/SearchHotel.php' was loaded over HTTPS, but requested an insecure frame 'http://www.adactinhotelapp.com/img-horizontal-carousel/index.html'. This request has been blocked; the content must be served over HTTPS. @ https://adactinhotelapp.com/SearchHotel.php:42

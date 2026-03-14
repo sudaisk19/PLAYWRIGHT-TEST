@@ -1,0 +1,14 @@
+{
+    "validUsers": [
+        {
+            "username": "haristester01",
+            "password": "haristester01",
+            "expectedMessage": "Welcome to Adactin Group of Hotels"
+        },
+        {
+            "username": "RandomGuy9571",
+            "password": "Random9571",
+            "expectedMessage": "Welcome to Adactin Group of Hotels"
+        }
+    ]
+}
